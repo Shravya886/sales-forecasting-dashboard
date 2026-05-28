@@ -1,0 +1,912 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0512.1636                               -->
+<workbook original-version='18.1' source-build='2026.1.2 (20261.26.0512.1636)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='sales' inline='true' name='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='sales' name='textscan.0bo15kf17vv9v718vdasf11j6vvw'>
+            <connection class='textscan' directory='C:/Users/mshra/Desktop' filename='sales.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0bo15kf17vv9v718vdasf11j6vvw' name='sales.csv' table='[sales#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='date' name='date' ordinal='0' />
+            <column datatype='integer' name='sales' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sales]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>sales</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='sales.csv' datatype='table' name='[__tableau_internal_object_id__].[sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED]' role='measure' type='quantitative' />
+      <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Sales' datatype='integer' name='[sales]' role='measure' type='quantitative' />
+      <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/mshra/AppData/Local/Temp/TableauTemp/#TableauTemp_0thrhpm19obrak10jhysr1btl5kw.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/28/2026 03:56:21 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>0</ordinal>
+              <family>sales.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>365</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sales</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sales</remote-alias>
+              <ordinal>1</ordinal>
+              <family>sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>233</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <default-sorts>
+        <manual-sort column='[none:Forecast Indicator:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;Actual&quot;</bucket>
+            <bucket>&quot;Estimate&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+      </default-sorts>
+      <object-graph>
+        <objects>
+          <object caption='sales.csv' id='sales.csv_1C0647528B5D4B568B88EB7A08B8E1ED'>
+            <properties context=''>
+              <relation connection='textscan.0bo15kf17vv9v718vdasf11j6vvw' name='sales.csv' table='[sales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='date' name='date' ordinal='0' />
+                  <column datatype='integer' name='sales' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Avg Sales'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='12'>&lt;Sheet Name&gt;   </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales' name='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm'>
+            <column-instance column='[sales]' derivation='Avg' name='[avg:sales:qk]' pivot='key' type='quantitative' />
+            <column caption='Sales' datatype='integer' name='[sales]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[avg:sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9414EDCF-0F08-4346-BF70-8273D48D0561}' />
+    </worksheet>
+    <worksheet name='Peak Sales'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales' name='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm'>
+            <column-instance column='[sales]' derivation='Max' name='[max:sales:qk]' pivot='key' type='quantitative' />
+            <column caption='Sales' datatype='integer' name='[sales]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[max:sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E21C10DF-832A-44E8-8911-7160F4401476}' />
+    </worksheet>
+    <worksheet name='Sales Trend Overtime 2023'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales' name='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm'>
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[sales]' derivation='Sum' forecast-column-base='[sum:sales:qk]' forecast-column-type='forecast-value' name='[fVal:sum:sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column caption='Sales' datatype='integer' name='[sales]' role='measure' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:date:qk]' included-values='in-range'>
+            <min>#2023-01-01#</min>
+            <max>#2023-12-31#</max>
+          </filter>
+          <slices>
+            <column>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:Forecast Indicator:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f17b79' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='mark-markers-mode' value='none' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[fVal:sum:sales:qk]</rows>
+        <cols>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[tmn:date:qk]</cols>
+        <forecast-specification auto-forecast-agg='true' band-confidence-level='95.000000' enabled='true' fill-type='fill-missing' ignore-last='1' model-type='auto-season' range-type='auto' show-prediction-bands='true' />
+      </table>
+      <simple-id uuid='{DBD56BB1-03C6-4571-B532-19B456A0282E}' />
+    </worksheet>
+    <worksheet name='Total Sales'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales' name='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y9kv4q05gs2ns1aj2shz0ov7pbm'>
+            <column caption='Sales' datatype='integer' name='[sales]' role='measure' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[sum:sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CE91B3C7-012A-4DBE-924F-F9B778D00FB8}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Sales Forecasting Dashboard (Predictive Analytics Project)'>
+      <style />
+      <size maxheight='860' maxwidth='1650' minheight='560' minwidth='420' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98084' id='7' param='horz' type-v2='layout-flow' w='99024' x='488' y='958'>
+            <zone h='98084' id='5' type-v2='layout-basic' w='89274' x='488' y='958'>
+              <zone h='70339' id='3' name='Sales Trend Overtime 2023' w='89274' x='488' y='28703'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='27745' id='9' name='Total Sales' w='25507' x='488' y='958'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='27745' id='10' name='Avg Sales' w='31749' x='25995' y='958'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='27745' id='11' name='Peak Sales' w='32018' x='57744' y='958'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98084' id='13' is-fixed='true' type-v2='layout-basic' w='9750' x='89762' y='958'>
+              <zone h='27745' id='6' param='vert' type-v2='layout-flow' w='9750' x='89762' y='958'>
+                <zone h='8623' id='8' name='Sales Trend Overtime 2023' pane-specification-id='0' param='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:Forecast Indicator:nk]' type-v2='color' w='9750' x='89762' y='958'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='70339' id='14' param='vert' type-v2='layout-flow' w='9750' x='89762' y='28703'>
+                <zone fixed-size='337' forceUpdate='true' h='41317' id='12' is-fixed='true' type-v2='text' w='9750' x='89762' y='28703'>
+                  <formatted-text>
+                    <run bold='true' fontsize='12'>Key Insights:</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Sales show a consistent upward trend</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Forecast predicts continued growth</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Seasonal fluctuations observed in weekly pattern</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='16' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98084' id='15' param='vert' type-v2='layout-flow' w='99024' x='488' y='958'>
+                <zone fixed-size='231' h='27745' id='9' is-fixed='true' name='Total Sales' w='25507' x='488' y='958'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='231' h='27745' id='10' is-fixed='true' name='Avg Sales' w='31749' x='25995' y='958'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='231' h='27745' id='11' is-fixed='true' name='Peak Sales' w='32018' x='57744' y='958'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='70339' id='3' is-fixed='true' name='Sales Trend Overtime 2023' w='89274' x='488' y='28703'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8623' id='8' name='Sales Trend Overtime 2023' pane-specification-id='0' param='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:Forecast Indicator:nk]' type-v2='color' w='9750' x='89762' y='958'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='337' forceUpdate='true' h='41317' id='12' type-v2='text' w='9750' x='89762' y='28703'>
+                  <formatted-text>
+                    <run bold='true' fontsize='12'>Key Insights:</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Sales show a consistent upward trend</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Forecast predicts continued growth</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontsize='12'>• Seasonal fluctuations observed in weekly pattern</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{2A2D17AB-ABD7-45B5-8A18-CDDC5BDFB34A}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sales Trend Overtime 2023'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:Forecast Indicator:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:date:qk]</field>
+            <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[yr:date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2F4A5755-2BAC-4E5C-9831-F372EBB9972C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Sales Forecasting Dashboard (Predictive Analytics Project)'>
+      <viewpoints>
+        <viewpoint name='Avg Sales' />
+        <viewpoint name='Peak Sales' />
+        <viewpoint name='Sales Trend Overtime 2023'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields>
+                      <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[tmn:date:qk]</field>
+                    </x-fields>
+                    <y-fields>
+                      <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[fVal:sum:sales:qk]</field>
+                    </y-fields>
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[tmn:date:qk]</field>
+                    <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[fPIL:sum:sales:qk]</field>
+                    <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[fPIU:sum:sales:qk]</field>
+                    <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[fVal:sum:sales:qk]</field>
+                    <field>[federated.0y9kv4q05gs2ns1aj2shz0ov7pbm].[none:Forecast Indicator:nk]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>#2024-04-01 00:00:00#</value>
+                  <value>18699</value>
+                  <value>23317</value>
+                  <value>21008</value>
+                  <value>&quot;Estimate&quot;</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='Total Sales' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{3CC9FE3E-5212-45F6-941D-5B8D9965D746}' />
+    </window>
+    <window class='worksheet' name='Total Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4AED8198-D753-4CAB-9542-06FD8949BD0E}' />
+    </window>
+    <window class='worksheet' name='Avg Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{516A37A3-81CB-4239-BC0D-4D046028FFD9}' />
+    </window>
+    <window class='worksheet' name='Peak Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{29D91A8F-BB04-4836-867F-8B223BC163ED}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='25' name='Avg Sales' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAZCAYAAACB6CjhAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACt0lEQVRYhe2Yv0vrUBiGH4PQoSVqDdZqHQqiQxXBWfEfEBcRReugoINTxwYcxEnEwU1R
+      6NBZhyI4ZHGvoi4BcRDBH9gUqq0gpLSeO4iBXHtrLbS5YB8IhPecvPnOG87HIU1CCMEvRnK6
+      AKdpBOB0AU7TCMDpApymEYDTBThNIwCnC3CaRgBOF+A0vz6A5nq/8OjoiJ2dHVRVZXR01NJf
+      X1+JxWKcnJyQz+fZ3t6mr6/vRx5/k8vl2NvbI5fL2fRQKMT09DRQ5wBub2/RNI3u7m5M07T0
+      m5sbotEok5OTxONxPB4P8/PzqKrKwMBARR6leHl54e7ujkgkgtvttnSXy2Xd1y2AfD5PLBZj
+      amqK4+Nj25gsy+zu7uL1ei1tbGyMZDJpC6CcRymenp5obW0lGAz+c07deoCmaXg8HkZGRr6M
+      KYpiWzxANpv9opXzKMXj4yM+n6/snLoEcH9/j6ZphMNhJOn7V76/v6Prum2hP/WAjwDa29sx
+      DAPDMEpumZpvgUKhQDweZ3x8nK6urm/nv729sbW1xebmJoqiVOXxSSAQ4OzsDF3XeX5+Rtd1
+      hoaGUFWVjo4OAJpq+Ussk8mwsrKC1+u1FgNwcXFBZ2cn/f39LC8vI8syl5eXrK+vs7q6yvDw
+      cFUelWAYBtFolI2NjY8QRA0pFosinU6LVCpluyKRiDg4OBDpdFoUi0WRyWTE0tKSOD8/r9qj
+      Uh4eHsTCwoJIpVJCCCFqugUkSbJ9tU9cLhctLS3WmK7ryLLM4OBg1R6FQoFkMkkwGMTv92MY
+      BoeHh8zMzNDW1gZ89JZEIkFvb6/1XN0PQqW4vr7m9PSUiYkJmx4Oh5mdna3IwzRN9vf3mZub
+      w+/3oygKPT09LC4uIkkSgUCAq6srQqEQa2trViOtaQ/4X8hms5imidvtth2I4JcEUI4/n/n1
+      DHG/mGIAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='25' name='Peak Sales' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAZCAYAAACB6CjhAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAB50lEQVRYhe2YvYriUBiG34mLCiJBGyEg2JgbsBRbrcXCRtDGyiuwUCzs1AtIZZNCRCxS
+      2FhY2frTKIiNKDYWEUOOqJEzxYAwODuZmWX3HNi85XcOD28ePhLIC6WU4j+OwLoA6zgCWBdg
+      HUcA6wKs4whgXYB1HAGsC7COI4B1AdZxBLAu8LsQQtBsNpFMJhGPx5HP5zGZTJ7uGYaBRqOB
+      TqfzI86vv/YEf5hqtYpoNApN0+D1erHf76Hr+uOcEAJVVaFpGjweD0RRfGKcz2dbDrcCRFFE
+      sViEILwtqSRJkCTpcd7v9wEA3W4Xqqp+yBgOh7YcLgVYloVUKvUo/VFyuZwtYzweI5PJfMrh
+      UsDpdEI4HMZqtcJ6vYbb7UYsFkMgEPgWwzAMWw6XL0HLslAoFNBut3G9XjGdTpHNZjEYDL7F
+      2G639hzKYY7HI91sNu9m9/ud1mo1Op/Pn+4rikIVRXlilEolWw6XG+D3+zGbzd7NbrcbTNOE
+      y+X6MiMUCtlyuBQgCAJ6vR52u91jtlgsQAhBJBL5MiOdTttyXijl86/waDRCq9WCLMu4XC44
+      HA6o1+uQZRmEEFQqFSyXSwCAaZoAAJ/PBwAol8tIJBK2HIBjAcDbuuq6DkEQEAwGP/2c/ZTD
+      tYB/kVf6gN/JtVAWEQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sales Forecasting Dashboard (Predictive Analytics Project)' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sales Trend Overtime 2023' width='192'>
+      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
+      vQ8AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='25' name='Total Sales' width='84'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
